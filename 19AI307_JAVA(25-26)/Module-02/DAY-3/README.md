@@ -35,13 +35,12 @@ To write a Java program that defines a class BankAccount with private attributes
 
 
 ## PROGRAM:
- ```
 /*
 Program to implement a Access Specifiers using Java
-Developed by: MOHAN RAJ C
-RegisterNumber: 212223040114
+## Developed by: MOHAN RAJ C
+## RegisterNumber: 212223040114
 */
-```
+
 
 ## SOURCE CODE:
 ```
